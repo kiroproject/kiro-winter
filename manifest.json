@@ -41,7 +41,8 @@
           "view": "winter-settings"
         }
       ]
-    }
+    },
+    "preview": "preview.webp"
   },
   "frontend_host_api": 1,
   "id": "kiro-winter",
@@ -54,5 +55,5 @@
     "system": "linux"
   },
   "schema_version": 1,
-  "version": "1.2.1"
+  "version": "1.2.2"
 }

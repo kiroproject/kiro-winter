@@ -81,7 +81,7 @@ async def admin(request):
 
 class Winter(Plugin):
     name = "kiro-winter"
-    version = "1.2.1"
+    version = "1.2.2"
     plugin_api_min_version = plugin_api_max_version = 1
 
     def migrations(self):

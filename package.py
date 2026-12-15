@@ -27,7 +27,7 @@ version = manifest["version"]
 out = Path(f"dist/kiro-winter-{version}.zip")
 index = Path("minishop-plugin.json")
 files = {p: Path(p).read_bytes() for p in (
-    "backend/kiro_winter/__init__.py", "frontend/index.js", "frontend/admin.js"
+    "backend/kiro_winter/__init__.py", "frontend/index.js", "frontend/admin.js", "frontend/preview.webp"
 )}
 check(f'version = "{version}"'.encode() in files["backend/kiro_winter/__init__.py"], "backend version")
 signature = "signatures/ed25519.sig"

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KIRO Winter · Демо</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f6fafc;background:radial-gradient(ellipse at 70% 8%,#14304b,#080f1c 75%);min-height:100dvh;font:15px/1.45 system-ui;--surface:#162639;--border:#375065;color-scheme:dark}
+main{width:min(100%,440px);padding:24px 18px 70px;margin:auto}header{font-weight:650;display:flex;justify-content:space-between;color:#91c7eb;letter-spacing:.04em}
+.home-brand{position:relative;isolation:isolate;text-align:center;padding:35px 0 14px;margin:12px 0 26px}.brand-mark{background:linear-gradient(145deg,#ffa84a,#e64814);color:white;box-shadow:0 6px 25px #e6532938;border:0;border-radius:28px;width:86px;height:86px;cursor:pointer;font:900 46px system-ui}
+h1{font-size:23px;margin:10px 0 0}.settings-row{border:1px solid var(--border);background:#101f31;border-radius:16px;display:grid;grid-template-columns:24px 1fr;gap:12px;align-items:center;padding:14px;margin-bottom:12px}
+.language-select-trigger{display:flex;align-items:center;justify-content:space-between;cursor:pointer;background:none;padding:0;border:0;color:inherit;text-align:left;font:inherit;width:100%}
+small{display:block;color:#a6bfd5;font-size:13px}p{color:#c3d6e8;text-align:center;font-size:14px}select{font:inherit}
+</style>
+<main class="phone-screen">
+<header>kiroproject <small>Демо · KIRO Winter</small></header>
+<div class="home-brand"><button type="button" class="brand-mark">K</button><h1>kirovpn</h1></div>
+<div class="settings-row-theme"></div><div id="slot"></div>
+</main>
+<script type="module">
+import {mountView,unmountView} from "../frontend/index.js";
+const config={enabled:true,tree:true,snow:true,drifts:true,plow:true,treeDefault:1,snowDefault:2,depthDefault:2,snowMax:3,depthMax:3};
+const props={language:"ru",host:{request:async()=>({config})}};
+const slot=document.querySelector("#slot");
+let home=mountView("winter",slot,props);
+mountView("winter-settings",slot,props);
+document.addEventListener("change",()=>{unmountView(home);home=mountView("winter",slot,props)});
+</script>
+</html>
