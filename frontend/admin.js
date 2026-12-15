@@ -13,22 +13,6 @@ const groups = [
     ],
   ],
   [
-    "Ёлка",
-    [
-      [
-        "tree",
-        "Разрешить ёлку",
-        "Выключите, чтобы убрать ёлку у всех пользователей.",
-      ],
-      [
-        "treeDefault",
-        "Вид по умолчанию",
-        "",
-        ["Выключена", "С огоньками", "Заснеженная"],
-      ],
-    ],
-  ],
-  [
     "Снегопад",
     [
       [
@@ -170,7 +154,6 @@ export function mountView(view, target) {
         const disabled =
           busy ||
           (!cfg.enabled && name !== "enabled") ||
-          (!cfg.tree && name === "treeDefault") ||
           (!cfg.snow && ["drifts", "snowDefault", "snowMax"].includes(name)) ||
           ((!cfg.snow || !cfg.drifts) &&
             ["depthDefault", "depthMax", "plow"].includes(name));

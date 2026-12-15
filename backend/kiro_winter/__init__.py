@@ -10,8 +10,8 @@ from db.migrator.engine import Migration
 
 
 DEFAULTS = {
-    "enabled": True, "tree": True, "snow": True, "drifts": True, "plow": True,
-    "treeDefault": 1, "snowDefault": 2, "depthDefault": 2,
+    "enabled": True, "snow": True, "drifts": True, "plow": True,
+    "snowDefault": 2, "depthDefault": 2,
     "snowMax": 3, "depthMax": 3,
 }
 
@@ -34,8 +34,7 @@ def valid(config):
             return False
         if type(default) is int:
             low = 1 if name.endswith("Max") else 0
-            high = 2 if name == "treeDefault" else 3
-            if not low <= value <= high:
+            if not low <= value <= 3:
                 return False
     return (config["snowDefault"] <= config["snowMax"]
             and config["depthDefault"] <= config["depthMax"])
@@ -50,7 +49,7 @@ async def read_config(request):
         data = await session.scalar(text("SELECT data FROM ext_kiro_winter_config WHERE id = 1"))
     if isinstance(data, str):
         data = json.loads(data)
-    return reply({**DEFAULTS, **(data or {})})
+    return reply({k: (data or {}).get(k, v) for k, v in DEFAULTS.items()})
 
 
 async def customer(request):
@@ -81,7 +80,7 @@ async def admin(request):
 
 class Winter(Plugin):
     name = "kiro-winter"
-    version = "1.2.2"
+    version = "1.2.3"
     plugin_api_min_version = plugin_api_max_version = 1
 
     def migrations(self):

@@ -3,7 +3,6 @@ function preferences(policy) {
   const values = {
     snow: policy.snowDefault,
     depth: policy.depthDefault,
-    tree: policy.treeDefault,
   };
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) values.snow = 0;
   let saved = {};
@@ -11,18 +10,13 @@ function preferences(policy) {
     const raw = JSON.parse(localStorage.getItem(key));
     if (raw && typeof raw === "object" && !Array.isArray(raw)) {
       for (const k of Object.keys(values))
-        if (
-          Number.isInteger(raw[k]) &&
-          raw[k] >= 0 &&
-          raw[k] <= (k === "tree" ? 2 : 3)
-        )
+        if (Number.isInteger(raw[k]) && raw[k] >= 0 && raw[k] <= 3)
           saved[k] = raw[k];
     } else if (localStorage.getItem("kiro.winter.enabled") === "false")
-      saved = { snow: 0, tree: 0 };
+      saved = { snow: 0 };
   } catch {}
   const cfg = { ...values, ...saved };
   cfg.snow = policy.snow ? Math.min(cfg.snow, policy.snowMax) : 0;
-  cfg.tree = policy.tree ? cfg.tree : 0;
   cfg.depth =
     policy.snow && policy.drifts ? Math.min(cfg.depth, policy.depthMax) : 0;
   return { cfg, saved };
@@ -46,37 +40,29 @@ function settings(target, props, policy) {
     row.querySelector("strong").textContent = en
       ? "Winter theme"
       : "Зимнее оформление";
-    const labels = en
-      ? ["Snowfall", "Snowdrifts", "Tree"]
-      : ["Снегопад", "Сугробы", "Ёлка"];
+    const labels = en ? ["Snowfall", "Snowdrifts"] : ["Снегопад", "Сугробы"];
     const options = en
       ? [
           [off, "Light", "Medium", "Heavy"],
           [off, "Low", "Medium", "High"],
-          [off, "Lights", "Snow-covered"],
         ]
       : [
           [off, "Лёгкий", "Умеренный", "Сильный"],
           [off, "Низкие", "Средние", "Высокие"],
-          [off, "С огоньками", "Заснеженная"],
         ];
     panel.replaceChildren();
     const selects = {};
     function summary() {
       if (selects.depth) selects.depth.disabled = !cfg.snow;
       hint.hidden = !(policy.plow && cfg.snow && cfg.depth);
-      row.querySelector("small").textContent =
-        [cfg.snow && (en ? "Snow" : "Снег"), cfg.tree && (en ? "Tree" : "Ёлка")]
-          .filter(Boolean)
-          .join(" · ") || off;
+      row.querySelector("small").textContent = cfg.snow
+        ? en
+          ? options[0][cfg.snow] + " snow"
+          : options[0][cfg.snow] + " снегопад"
+        : off;
     }
-    for (const [i, k] of ["snow", "depth", "tree"].entries()) {
-      if (
-        (k === "tree" && !policy.tree) ||
-        (k === "snow" && !policy.snow) ||
-        (k === "depth" && (!policy.snow || !policy.drifts))
-      )
-        continue;
+    for (const [i, k] of ["snow", "depth"].entries()) {
+      if (k === "depth" && !policy.drifts) continue;
       const label = document.createElement("label");
       label.style.cssText =
         "display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:46px;font-size:14px";
@@ -85,7 +71,7 @@ function settings(target, props, policy) {
       select.style.cssText =
         "font:inherit;color:inherit;background:var(--surface,Canvas);border:1px solid var(--border,#8886);border-radius:10px;padding:7px;max-width:60%";
       options[i]
-        .slice(0, (k === "tree" ? 2 : policy[k + "Max"]) + 1)
+        .slice(0, policy[k + "Max"] + 1)
         .forEach((v, n) => select.add(new Option(v, n)));
       select.value = cfg[k];
       select.onchange = () => {
@@ -114,28 +100,6 @@ function settings(target, props, policy) {
   if (anchor) anchor.after(row);
   else target.append(row);
   return { update, dispose: () => row.remove() };
-}
-
-function pine(mode) {
-  const el = document.createElement("div");
-  el.setAttribute("aria-hidden", "true");
-  el.style.cssText =
-    "position:absolute;right:0;bottom:0;height:100%;max-height:235px;width:32%;pointer-events:none;z-index:-1";
-  let branches = "";
-  for (let i = 0; i < 6; i++) {
-    const w = 17 + 7 * i;
-    branches += `<g transform="translate(60 ${19 + i * 21})"><path fill="url(#kwgreen)" d="M0 -4 Q${w * 0.65} 26 ${w} 34l-12 -2 6 6 -19 -3Q0 45 -${w - 8} 37l5 -5 -13 2Q-${w * 0.65} 26 0 -4"/><path fill="#f3ffff" opacity="${mode === 2 ? 0.94 : 0.57}" d="M-${w} 34Q-${w * 0.55} 33 -3 25Q${w * 0.5} 36 ${w} 34Q${w * 0.6} 42 3 35Q-8 43 -${w} 34"/>`;
-    if (mode === 1) {
-      branches += `<path d="M-${w * 0.73} 24Q0 38 ${w * 0.73} 19" fill="none" stroke="#ffd28c" stroke-width="1.2"/>`;
-      for (let j = 0; j <= i + 2; j++) {
-        const t = j / (i + 2);
-        branches += `<g transform="translate(${(t - 0.5) * w * 1.46} ${24 + 28 * t * (1 - t) - 5 * t})"><circle r="7" fill="url(#kwglow)"/><circle r="2.25" fill="${["#fff8cd", "#ff826d", "#ffdc61"][(i + j) % 3]}"/></g>`;
-      }
-    }
-    branches += "</g>";
-  }
-  el.innerHTML = `<svg width="100%" height="100%" viewBox="0 0 120 175" preserveAspectRatio="xMaxYMax meet"><defs><linearGradient id="kwgreen" x2=".35" y2="1"><stop stop-color="#65d9ad"/><stop offset="1" stop-color="#075c55"/></linearGradient><radialGradient id="kwglow"><stop stop-color="#ffe089"/><stop offset="1" stop-color="#ffae35" stop-opacity="0"/></radialGradient></defs><ellipse cx="60" cy="164" rx="56" ry="7" fill="#d2edff" opacity=".8"/><path fill="#865c42" d="M54 144h12v21H54z"/>${branches}<circle cx="60" cy="15" r="15" fill="url(#kwglow)"/><path fill="#ffe38b" d="M60 2l4 9 10 1-8 7 3 10-9-6-9 6 3-10-8-7 10-1Z"/></svg>`;
-  return el;
 }
 
 function truck(c, x, t) {
@@ -415,7 +379,7 @@ function snowfall(cfg, logo) {
   };
 }
 function apply(view, target, props, policy) {
-  if (!policy.enabled || (!policy.tree && !policy.snow)) return null;
+  if (!policy.enabled || !policy.snow) return null;
   if (view === "winter-settings") return settings(target, props, policy);
   const { cfg } = preferences(policy);
   const root = target.closest(".phone-screen") || document;
@@ -423,14 +387,11 @@ function apply(view, target, props, policy) {
   const logo =
     header?.querySelector(".brand-mark") ||
     header?.querySelector(".home-logo-slot");
-  const tree = cfg.tree && header ? pine(cfg.tree) : null;
-  if (tree) header.append(tree);
   const stop = cfg.snow
     ? snowfall(cfg, policy.plow && cfg.depth ? logo : null)
     : null;
   return {
     dispose() {
-      tree?.remove();
       stop?.();
     },
   };

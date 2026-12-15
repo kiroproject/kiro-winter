@@ -18,7 +18,7 @@ small{display:block;color:#a6bfd5;font-size:13px}p{color:#c3d6e8;text-align:cent
 </main>
 <script type="module">
 import {mountView,unmountView} from "../frontend/index.js";
-const config={enabled:true,tree:true,snow:true,drifts:true,plow:true,treeDefault:1,snowDefault:2,depthDefault:2,snowMax:3,depthMax:3};
+const config={enabled:true,snow:true,drifts:true,plow:true,snowDefault:2,depthDefault:2,snowMax:3,depthMax:3};
 const props={language:"ru",host:{request:async()=>({config})}};
 const slot=document.querySelector("#slot");
 let home=mountView("winter",slot,props);
