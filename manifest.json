@@ -1,0 +1,58 @@
+{
+  "backend": {
+    "entry_point": "kiro_winter:plugin"
+  },
+  "core_compatibility": {
+    "mode": "capabilities",
+    "requires": {
+      "ui_composition": 1,
+      "user_ui": 1
+    }
+  },
+  "core_revision": "8f7939df",
+  "description": "Снег, сугробы и ёлка. Общие настройки в админке и личные в профиле. Нажмите на логотип, чтобы расчистить снег.",
+  "frontend": {
+    "entry": "admin.js",
+    "settings_tabs": [
+      {
+        "id": "settings",
+        "label": "Зимнее оформление",
+        "order": 0,
+        "view": "settings"
+      }
+    ],
+    "user": {
+      "entry": "index.js",
+      "slots": [
+        {
+          "id": "winter",
+          "label": "Зимнее оформление",
+          "order": 5,
+          "placement": "after",
+          "target": "user.home.content",
+          "view": "winter"
+        },
+        {
+          "id": "winter-settings",
+          "label": "Зимнее оформление",
+          "order": 5,
+          "placement": "after",
+          "target": "user.settings.content",
+          "view": "winter-settings"
+        }
+      ]
+    }
+  },
+  "frontend_host_api": 1,
+  "id": "kiro-winter",
+  "name": "KIRO Winter",
+  "plugin_api": 1,
+  "publisher": "kiroproject",
+  "runtime": {
+    "machine": "x86_64",
+    "python": "3.12",
+    "system": "linux"
+  },
+  "schema_version": 1,
+  "version": "1.2.1"
+}
