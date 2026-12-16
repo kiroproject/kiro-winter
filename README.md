@@ -7,13 +7,15 @@
 
 **KIRO Winter** добавляет на главную страницу [Remnawave Minishop](https://github.com/3252a8/remnawave-minishop) снегопад. Снег постепенно собирается в сугробы. Нажмите на логотип магазина, и снегоуборщик проедет слева направо, расчищая снег.
 
+## About
+
+Зимнее оформление для Remnawave Minishop: настраиваемый снегопад, реалистичные сугробы и снегоуборщик. Плагин поддерживает глобальные ограничения для магазина и личные настройки пользователя.
+
+#kiro-winter #remnawave-minishop #minishop-plugin #winter-theme #snowfall
+
 Версия **1.2.4** · издатель `kiroproject` · Plugin API v1
 
 [Скачать подписанный ZIP](dist/kiro-winter-1.2.4.zip) · [Установка](#установка) · [История версий](CHANGELOG.md) · [HTTP API](docs/api.md)
-
-<p align="center">
-  <a href="https://t.me/kirovpnapp?start=gh_winter"><img src="docs/kirovpn.gif" alt="kirovpn — Telegram-бот и мини-приложение" width="100%"></a>
-</p>
 
 ## Возможности
 
