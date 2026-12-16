@@ -1,0 +1,64 @@
+.kiro-winter-admin {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  color: var(--admin-text);
+}
+
+.kiro-winter-admin__card {
+  min-width: 0;
+  color: var(--admin-text);
+  background: var(--admin-card-bg);
+  border-color: var(--admin-border);
+}
+
+.kiro-winter-admin__intro .admin-card-body {
+  display: grid;
+  gap: 6px;
+}
+
+.kiro-winter-admin__intro h2 {
+  margin: 0;
+  color: var(--admin-text);
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.kiro-winter-admin__intro p,
+.kiro-winter-admin__message {
+  margin: 0;
+  color: var(--admin-muted);
+  line-height: 1.55;
+}
+
+.kiro-winter-admin__message {
+  font-size: 13px;
+}
+
+.kiro-winter-admin__message[data-state="error"] {
+  color: var(--danger, var(--admin-text));
+}
+
+.kiro-winter-admin__message[data-state="success"] {
+  color: var(--success, var(--admin-text));
+}
+
+.kiro-winter-admin__message[data-state="pending"],
+.kiro-winter-admin__message[data-state="saving"] {
+  color: var(--admin-muted);
+}
+
+.kiro-winter-admin__select {
+  width: min(100%, 220px);
+  min-width: 0;
+}
+
+.kiro-winter-admin__retry {
+  justify-self: start;
+}
+
+@media (max-width: 720px) {
+  .kiro-winter-admin__select {
+    width: 100%;
+  }
+}

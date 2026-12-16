@@ -1,4 +1,5 @@
 import json
+from pathlib import Path
 
 from aiohttp import web
 from sqlalchemy import text
@@ -80,7 +81,7 @@ async def admin(request):
 
 class Winter(Plugin):
     name = "kiro-winter"
-    version = "1.2.3"
+    version = "1.2.4"
     plugin_api_min_version = plugin_api_max_version = 1
 
     def migrations(self):
@@ -88,6 +89,9 @@ class Winter(Plugin):
 
     def setup(self, ctx):
         pass
+
+    def locales_dir(self):
+        return Path(__file__).parent.parent / "locales"
 
     def setup_web(self, ctx, app, *, scope):
         if scope == WEB_SCOPE_WEBAPP:

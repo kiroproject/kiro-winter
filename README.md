@@ -7,9 +7,9 @@
 
 **KIRO Winter** добавляет на главную страницу [Remnawave Minishop](https://github.com/3252a8/remnawave-minishop) снегопад. Снег постепенно собирается в сугробы. Нажмите на логотип магазина, и снегоуборщик проедет слева направо, расчищая снег.
 
-Версия **1.2.3** · издатель `kiroproject` · Plugin API v1
+Версия **1.2.4** · издатель `kiroproject` · Plugin API v1
 
-[Скачать подписанный ZIP](dist/kiro-winter-1.2.3.zip) · [Установка](#установка) · [История версий](CHANGELOG.md) · [HTTP API](docs/api.md)
+[Скачать подписанный ZIP](dist/kiro-winter-1.2.4.zip) · [Установка](#установка) · [История версий](CHANGELOG.md) · [HTTP API](docs/api.md)
 
 <p align="center">
   <a href="https://t.me/kirovpnapp?start=gh_winter"><img src="docs/kirovpn.gif" alt="kirovpn — Telegram-бот и мини-приложение" width="100%"></a>
@@ -34,9 +34,9 @@
 ## Установка
 
 1. В админке Minishop откройте «Плагины» и выберите установку из Git-репозитория.
-2. Укажите `https://github.com/kiroproject/kiro-winter`. Для ручной установки загрузите [ZIP версии 1.2.3](dist/kiro-winter-1.2.3.zip).
+2. Укажите `https://github.com/kiroproject/kiro-winter`. Для ручной установки загрузите [ZIP версии 1.2.4](dist/kiro-winter-1.2.4.zip).
 3. Проверьте издателя `kiroproject` и включите плагин. Разрешите пользовательский интерфейс, если магазин запрашивает это отдельно.
-4. Откройте `/admin/plugins?plugin=kiro-winter&tab=settings` и нажмите «Сохранить» в конце формы после настройки.
+4. Откройте `/admin/plugins?plugin=kiro-winter&tab=settings`. Изменения настроек сохраняются автоматически.
 
 Пакет рассчитан на Linux x86_64, Python 3.12 и Minishop с поддержкой Plugin API 1, user_ui 1 и ui_composition 1. При установке создаётся таблица общих настроек `ext_kiro_winter_config`.
 
@@ -56,6 +56,8 @@
 - `backend/kiro_winter/` — миграция, проверка прав и хранение общих настроек.
 - `frontend/index.js` — клиентские эффекты и личные настройки.
 - `frontend/admin.js` — интерфейс администратора.
+- `frontend/admin.css` и `frontend/customer.css` — локальные стили интерфейсов.
+- `locales/` — подписи интерфейса на русском и английском языках.
 - `frontend/preview.webp` — обложка каталога Minishop.
 - `minishop-plugin.json` — путь к подписанному архиву и его SHA-256.
 

@@ -25,15 +25,26 @@ function preferences(policy) {
 function settings(target, props, policy) {
   const { cfg, saved } = preferences(policy);
   const row = document.createElement("div");
-  row.className = "settings-row settings-row-language";
+  row.className = "settings-row settings-row-language kiro-winter-settings__row";
+  row.setAttribute("data-kiro-winter-settings", "");
+  const panelId = `kiro-winter-options-${Math.random().toString(36).slice(2)}`;
   row.innerHTML = `<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">${[0, 60, 120].map((a) => `<path transform="rotate(${a} 12 12)" d="M12 1V23M9 4L12 7L15 4M9 20L12 17L15 20"/>`).join("")}</svg>
- <button type="button" class="language-select-trigger" aria-expanded="false"><span class="language-select-copy"><strong></strong><small class="language-select-current"></small></span><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.6" aria-hidden="true"><path d="M5 6L8 3L11 6M5 10L8 13L11 10"/></svg></button><div hidden style="grid-column:1/-1;padding:0 4px 6px"></div>`;
+ <button type="button" class="language-select-trigger" aria-expanded="false" aria-controls="${panelId}"><span class="language-select-copy"><strong></strong><small class="language-select-current"></small></span><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.6" aria-hidden="true"><path d="M5 6L8 3L11 6M5 10L8 13L11 10"/></svg></button><div id="${panelId}" class="kiro-winter-settings__panel" role="group" hidden></div>`;
   const button = row.querySelector("button"),
     panel = row.lastElementChild;
   button.onclick = () => {
     panel.hidden = !panel.hidden;
     button.setAttribute("aria-expanded", String(!panel.hidden));
   };
+  button.setAttribute("aria-label", document.documentElement.lang.startsWith("en") ? "Winter theme settings" : "Настройки зимнего оформления");
+  function onKeydown(event) {
+    if (event.key === "Escape" && !panel.hidden) {
+      panel.hidden = true;
+      button.setAttribute("aria-expanded", "false");
+      button.focus();
+    }
+  }
+  row.addEventListener("keydown", onKeydown);
   function update({ language }) {
     const en = language?.startsWith("en");
     const off = en ? "Off" : "Выкл.";
@@ -64,12 +75,10 @@ function settings(target, props, policy) {
     for (const [i, k] of ["snow", "depth"].entries()) {
       if (k === "depth" && !policy.drifts) continue;
       const label = document.createElement("label");
-      label.style.cssText =
-        "display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:46px;font-size:14px";
+      label.className = "kiro-winter-settings__option";
       label.textContent = labels[i];
       const select = (selects[k] = document.createElement("select"));
-      select.style.cssText =
-        "font:inherit;color:inherit;background:var(--surface,Canvas);border:1px solid var(--border,#8886);border-radius:10px;padding:7px;max-width:60%";
+      select.className = "kiro-winter-settings__select";
       options[i]
         .slice(0, policy[k + "Max"] + 1)
         .forEach((v, n) => select.add(new Option(v, n)));
@@ -93,13 +102,11 @@ function settings(target, props, policy) {
     panel.append(hint);
   }
   update(props);
-  const main = target.closest(".phone-screen") || document;
-  const anchor =
-    main.querySelector(".settings-row-theme") ||
-    main.querySelector(".settings-row-language");
-  if (anchor) anchor.after(row);
-  else target.append(row);
-  return { update, dispose: () => row.remove() };
+  const group = document.createElement("div");
+  group.className = "settings-list settings-group kiro-winter-settings";
+  group.append(row);
+  target.append(group);
+  return { update, dispose: () => { row.removeEventListener("keydown", onKeydown); group.remove(); } };
 }
 
 function truck(c, x, t) {

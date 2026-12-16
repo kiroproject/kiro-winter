@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "artifact": "dist/kiro-winter-1.2.3.zip",
-  "sha256": "33c2991b9c07e50fe2381df27d7070dd597182f09eaf93817f5f54ded4eb9677",
-  "version": "1.2.3"
+  "artifact": "dist/kiro-winter-1.2.4.zip",
+  "sha256": "cd1fd503508808b0a6bb63eb171ea4650d96c0338802dd39130d199dfde37904",
+  "version": "1.2.4"
 }

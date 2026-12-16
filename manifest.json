@@ -13,16 +13,19 @@
   "description": "Снегопад, сугробы и снегоуборщик. Общие настройки в админке и личные в профиле. Нажмите на логотип, чтобы расчистить снег.",
   "frontend": {
     "entry": "admin.js",
+    "styles": ["admin.css"],
     "settings_tabs": [
       {
         "id": "settings",
         "label": "Зимнее оформление",
+        "i18nKey": "admin_kiro_winter_settings",
         "order": 0,
         "view": "settings"
       }
     ],
     "user": {
       "entry": "index.js",
+      "styles": ["customer.css"],
       "slots": [
         {
           "id": "winter",
@@ -37,7 +40,7 @@
           "label": "Зимнее оформление",
           "order": 5,
           "placement": "after",
-          "target": "user.settings.content",
+          "target": "user.settings.profile",
           "view": "winter-settings"
         }
       ]
@@ -55,5 +58,5 @@
     "system": "linux"
   },
   "schema_version": 1,
-  "version": "1.2.3"
+  "version": "1.2.4"
 }

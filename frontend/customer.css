@@ -1,0 +1,70 @@
+.kiro-winter-settings {
+  --kiro-winter-row-surface: var(--panel, transparent);
+  min-width: 0;
+}
+
+.kiro-winter-settings__row {
+  min-width: 0;
+  background: var(--kiro-winter-row-surface);
+}
+
+.kiro-winter-settings__row .language-select-trigger {
+  min-width: 0;
+  color: var(--text);
+  text-align: left;
+  font: inherit;
+}
+
+.kiro-winter-settings__row .language-select-copy {
+  min-width: 0;
+}
+
+.kiro-winter-settings__row .language-select-copy strong,
+.kiro-winter-settings__row .language-select-current {
+  overflow-wrap: anywhere;
+}
+
+.kiro-winter-settings__panel {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  padding: 0 4px 6px;
+}
+
+.kiro-winter-settings__panel[hidden] {
+  display: none;
+}
+
+.kiro-winter-settings__option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-width: 0;
+  min-height: 46px;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.kiro-winter-settings__select {
+  width: auto;
+  max-width: 58%;
+  min-width: 0;
+  padding: 7px 9px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius, 10px);
+  color: var(--text);
+  background: var(--panel, transparent);
+  font: inherit;
+}
+
+.kiro-winter-settings__select:focus-visible,
+.kiro-winter-settings__row .language-select-trigger:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.kiro-winter-settings__panel > small {
+  color: var(--muted);
+}
