@@ -1,1 +1,34 @@
-IyBIVFRQIEFQSSBLSVJPIFdpbnRlcgoK0JLRgdC1INC80LDRgNGI0YDRg9GC0Ysg0LjRgdC/0L7Qu9GM0LfRg9GO0YIg0YHQtdGB0YHQuNGOIE1pbmlzaG9wLiDQn9GA0Lgg0LfQsNC/0LjRgdC4INCw0LTQvNC40L3QutCwINC+0YLQv9GA0LDQstC70Y/QtdGCINC30LDQs9C+0LvQvtCy0L7QuiBgWC1DU1JGLVRva2VuYCDRgdC+INC30L3QsNGH0LXQvdC40LXQvCBjb29raWUgYHJ3X3dlYmFwcF9jc3JmYC4g0KPRgdC/0LXRiNC90YvQuSDQvtGC0LLQtdGCINGB0L7QtNC10YDQttC40YIgYG9rOiB0cnVlYCDQuCDQvtCx0YrQtdC60YIgYGNvbmZpZ2AuINCe0YLQstC10YLRiyDRgSDQvdCw0YHRgtGA0L7QudC60LDQvNC4INC90LUg0LrQtdGI0LjRgNGD0Y7RgtGB0Y8g0LHRgNCw0YPQt9C10YDQvtC8LgoKfCDQnNC10YLQvtC0INC4INC/0YPRgtGMIHwg0JTQvtGB0YLRg9C/IHwg0JTQtdC50YHRgtCy0LjQtSB8CnwgLS0tIHwgLS0tIHwgLS0tIHwKfCBgR0VUIC9hcGkvcGx1Z2lucy9raXJvLXdpbnRlci9jb25maWdgIHwg0JDQstGC0L7RgNC40LfQvtCy0LDQvdC90YvQuSDQutC70LjQtdC90YIgfCDQn9GA0L7Rh9C40YLQsNGC0Ywg0L7QsdGJ0LjQtSDQv9Cw0YDQsNC80LXRgtGA0YsgfAp8IGBHRVQgL2FwaS9hZG1pbi9raXJvLXdpbnRlci9jb25maWdgIHwg0JDQtNC80LjQvdC40YHRgtGA0LDRgtC+0YAgfCDQl9Cw0LPRgNGD0LfQuNGC0Ywg0YTQvtGA0LzRgyB8CnwgYFBVVCAvYXBpL2FkbWluL2tpcm8td2ludGVyL2NvbmZpZ2AgfCDQkNC00LzQuNC90LjRgdGC0YDQsNGC0L7RgCB8INCX0LDQvNC10L3QuNGC0Ywg0LLRgdC1INC+0LHRidC40LUg0L/QsNGA0LDQvNC10YLRgNGLIHwKCiMjINCi0LXQu9C+IFBVVCDRgdC+INGB0YLQsNC90LTQsNGA0YLQvdGL0LzQuCDQt9C90LDRh9C10L3QuNGP0LzQuAoKYGBganNvbgp7CiAgImVuYWJsZWQiOiB0cnVlLAogICJzbm93IjogdHJ1ZSwKICAiZHJpZnRzIjogdHJ1ZSwKICAicGxvdyI6IHRydWUsCiAgInNub3dEZWZhdWx0IjogMiwKICAiZGVwdGhEZWZhdWx0IjogMiwKICAic25vd01heCI6IDMsCiAgImRlcHRoTWF4IjogMywKICAic25vd2ZsYWtlU3R5bGUiOiAibWl4ZWQiLAogICJzbm93Zmxha2VTaXplIjogMiwKICAic25vd2ZsYWtlQ29sb3IiOiAiI2ZmZmZmZiIsCiAgInBsb3dJbWFnZSI6IG51bGwKfQpgYGAKCtCS0YHQtSDQv9C+0LvRjyDQvtCx0Y/Qt9Cw0YLQtdC70YzQvdGLLiDQlNC70Y8g0YHQvdC10LPQvtC/0LDQtNCwINC4INGB0YPQs9GA0L7QsdC+0LIgMCDQvtGC0LrQu9GO0YfQsNC10YIg0Y3RhNGE0LXQutGCLCAx4oCTMyDQt9Cw0LTQsNGO0YIg0YPRgNC+0LLQtdC90YwuINCc0LDQutGB0LjQvNGD0LzRiyDQtNC+0L/Rg9GB0LrQsNGO0YIg0YLQvtC70YzQutC+IDHigJMzLiDQndCw0YfQsNC70YzQvdGL0Lkg0YPRgNC+0LLQtdC90Ywg0L3QtSDQtNC+0LvQttC10L0g0L/RgNC10LLRi9GI0LDRgtGMINC80LDQutGB0LjQvNGD0LwuCgpgc25vd2ZsYWtlU3R5bGVgINC/0YDQuNC90LjQvNCw0LXRgiBgbWl4ZWRgLCBgZG90c2Ag0LjQu9C4IGBjcnlzdGFsc2A7IGBzbm93Zmxha2VTaXplYCDigJQg0YfQuNGB0LvQviDQvtGCIDEg0LTQviAzOyBgc25vd2ZsYWtlQ29sb3JgIOKAlCBIRVgt0YbQstC10YIgYCNSUkdHQkJgLiBgcGxvd0ltYWdlYCDRgNCw0LLQtdC9IGBudWxsYCDQtNC70Y8g0LLRgdGC0YDQvtC10L3QvdC+0LPQviDRgdC90LXQs9C+0YPQsdC+0YDRidC40LrQsCDQuNC70Lgg0YHQvtC00LXRgNC20LjRgiBkYXRhIFVSTCBQTkcvV2ViUCDRgNCw0LfQvNC10YDQvtC8INC90LUg0LHQvtC70LXQtSA1MTIg0JrQuNCRLiDQodC10YDQstC10YAg0L/RgNC+0LLQtdGA0Y/QtdGCIE1JTUUt0L/RgNC10YTQuNC60YEsINGB0LjQs9C90LDRgtGD0YDRgyDQuCDRgNCw0LfQvNC10YAg0LjQt9C+0LHRgNCw0LbQtdC90LjRjy4KCtCd0LXQstC10YDQvdGL0Lkg0L3QsNCx0L7RgCDQutC70Y7Rh9C10LksINGC0LjQvyDQuNC70Lgg0LTQuNCw0L/QsNC30L7QvSDQstC+0LfQstGA0LDRidCw0LXRgiBIVFRQIDQwMCDRgSDQvtGI0LjQsdC60L7QuSBgaW52YWxpZF93aW50ZXJfY29uZmlnYC4g0JrQu9C40LXQvdGCINCx0LXQtyDQsNCy0YLQvtGA0LjQt9Cw0YbQuNC4INC/0L7Qu9GD0YfQsNC10YIgNDAxLCDQt9Cw0L/RgNC+0YEg0Log0LDQtNC80LjQvdC40YHRgtGA0LDRgtC40LLQvdGL0Lwg0LzQsNGA0YjRgNGD0YLQsNC8INCx0LXQtyDQv9GA0LDQsiDQsNC00LzQuNC90LjRgdGC0YDQsNGC0L7RgNCwINC+0YLQutC70L7QvdGP0LXRgtGB0Y8uINCb0LjRh9C90YvQtSDQv9GA0LXQtNC/0L7Rh9GC0LXQvdC40Y8g0YXRgNCw0L3Rj9GC0YHRjyDQvdCwINGD0YHRgtGA0L7QudGB0YLQstC1INC4INCyINC30LDQv9GA0L7RgdGLINC90LUg0L/QtdGA0LXQtNCw0Y7RgtGB0Y8uCg==
+# HTTP API KIRO Winter
+
+Все маршруты используют сессию Minishop. При записи админка отправляет заголовок `X-CSRF-Token` со значением cookie `rw_webapp_csrf`. Успешный ответ содержит `ok: true` и объект `config`. Ответы с настройками не кешируются браузером.
+
+| Метод и путь | Доступ | Действие |
+| --- | --- | --- |
+| `GET /api/plugins/kiro-winter/config` | Авторизованный клиент | Прочитать общие параметры |
+| `GET /api/admin/kiro-winter/config` | Администратор | Загрузить форму |
+| `PUT /api/admin/kiro-winter/config` | Администратор | Заменить все общие параметры |
+
+## Тело PUT со стандартными значениями
+
+```json
+{
+  "enabled": true,
+  "snow": true,
+  "drifts": true,
+  "plow": true,
+  "snowDefault": 2,
+  "depthDefault": 2,
+  "snowMax": 3,
+  "depthMax": 3,
+  "snowflakeStyle": "mixed",
+  "snowflakeSize": 2,
+  "snowflakeColor": "#ffffff",
+  "plowImage": null
+}
+```
+
+Все поля обязательны. Для снегопада и сугробов 0 отключает эффект, 1–3 задают уровень. Максимумы допускают только 1–3. Начальный уровень не должен превышать максимум.
+
+`snowflakeStyle` принимает `mixed`, `dots` или `crystals`; `snowflakeSize` — число от 1 до 3; `snowflakeColor` — HEX-цвет `#RRGGBB`. `plowImage` равен `null` для встроенного снегоуборщика или содержит data URL PNG/WebP размером не более 512 КиБ. Сервер проверяет MIME-префикс, сигнатуру и размер изображения.
+
+Неверный набор ключей, тип или диапазон возвращает HTTP 400 с ошибкой `invalid_winter_config`. Клиент без авторизации получает 401, запрос к административным маршрутам без прав администратора отклоняется. Личные предпочтения хранятся на устройстве и в запросы не передаются.

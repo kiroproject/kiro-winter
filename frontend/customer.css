@@ -1,1 +1,70 @@
-Lmtpcm8td2ludGVyLXNldHRpbmdzIHsKICAtLWtpcm8td2ludGVyLXJvdy1zdXJmYWNlOiB2YXIoLS1wYW5lbCwgdHJhbnNwYXJlbnQpOwogIG1pbi13aWR0aDogMDsKfQoKLmtpcm8td2ludGVyLXNldHRpbmdzX19yb3cgewogIG1pbi13aWR0aDogMDsKICBiYWNrZ3JvdW5kOiB2YXIoLS1raXJvLXdpbnRlci1yb3ctc3VyZmFjZSk7Cn0KCi5raXJvLXdpbnRlci1zZXR0aW5nc19fcm93IC5sYW5ndWFnZS1zZWxlY3QtdHJpZ2dlciB7CiAgbWluLXdpZHRoOiAwOwogIGNvbG9yOiB2YXIoLS10ZXh0KTsKICB0ZXh0LWFsaWduOiBsZWZ0OwogIGZvbnQ6IGluaGVyaXQ7Cn0KCi5raXJvLXdpbnRlci1zZXR0aW5nc19fcm93IC5sYW5ndWFnZS1zZWxlY3QtY29weSB7CiAgbWluLXdpZHRoOiAwOwp9Cgoua2lyby13aW50ZXItc2V0dGluZ3NfX3JvdyAubGFuZ3VhZ2Utc2VsZWN0LWNvcHkgc3Ryb25nLAoua2lyby13aW50ZXItc2V0dGluZ3NfX3JvdyAubGFuZ3VhZ2Utc2VsZWN0LWN1cnJlbnQgewogIG92ZXJmbG93LXdyYXA6IGFueXdoZXJlOwp9Cgoua2lyby13aW50ZXItc2V0dGluZ3NfX3BhbmVsIHsKICBncmlkLWNvbHVtbjogMSAvIC0xOwogIGRpc3BsYXk6IGdyaWQ7CiAgZ2FwOiAycHg7CiAgbWluLXdpZHRoOiAwOwogIHBhZGRpbmc6IDAgNHB4IDZweDsKfQoKLmtpcm8td2ludGVyLXNldHRpbmdzX19wYW5lbFtoaWRkZW5dIHsKICBkaXNwbGF5OiBub25lOwp9Cgoua2lyby13aW50ZXItc2V0dGluZ3NfX29wdGlvbiB7CiAgZGlzcGxheTogZmxleDsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIGp1c3RpZnktY29udGVudDogc3BhY2UtYmV0d2VlbjsKICBnYXA6IDEwcHg7CiAgbWluLXdpZHRoOiAwOwogIG1pbi1oZWlnaHQ6IDQ2cHg7CiAgY29sb3I6IHZhcigtLXRleHQpOwogIGZvbnQtc2l6ZTogMTRweDsKfQoKLmtpcm8td2ludGVyLXNldHRpbmdzX19zZWxlY3QgewogIHdpZHRoOiBhdXRvOwogIG1heC13aWR0aDogNTglOwogIG1pbi13aWR0aDogMDsKICBwYWRkaW5nOiA3cHggOXB4OwogIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWJvcmRlcik7CiAgYm9yZGVyLXJhZGl1czogdmFyKC0tcmFkaXVzLCAxMHB4KTsKICBjb2xvcjogdmFyKC0tdGV4dCk7CiAgYmFja2dyb3VuZDogdmFyKC0tcGFuZWwsIHRyYW5zcGFyZW50KTsKICBmb250OiBpbmhlcml0Owp9Cgoua2lyby13aW50ZXItc2V0dGluZ3NfX3NlbGVjdDpmb2N1cy12aXNpYmxlLAoua2lyby13aW50ZXItc2V0dGluZ3NfX3JvdyAubGFuZ3VhZ2Utc2VsZWN0LXRyaWdnZXI6Zm9jdXMtdmlzaWJsZSB7CiAgb3V0bGluZTogMnB4IHNvbGlkIHZhcigtLWFjY2VudCk7CiAgb3V0bGluZS1vZmZzZXQ6IDJweDsKfQoKLmtpcm8td2ludGVyLXNldHRpbmdzX19wYW5lbCA+IHNtYWxsIHsKICBjb2xvcjogdmFyKC0tbXV0ZWQpOwp9Cg==
+.kiro-winter-settings {
+  --kiro-winter-row-surface: var(--panel, transparent);
+  min-width: 0;
+}
+
+.kiro-winter-settings__row {
+  min-width: 0;
+  background: var(--kiro-winter-row-surface);
+}
+
+.kiro-winter-settings__row .language-select-trigger {
+  min-width: 0;
+  color: var(--text);
+  text-align: left;
+  font: inherit;
+}
+
+.kiro-winter-settings__row .language-select-copy {
+  min-width: 0;
+}
+
+.kiro-winter-settings__row .language-select-copy strong,
+.kiro-winter-settings__row .language-select-current {
+  overflow-wrap: anywhere;
+}
+
+.kiro-winter-settings__panel {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  padding: 0 4px 6px;
+}
+
+.kiro-winter-settings__panel[hidden] {
+  display: none;
+}
+
+.kiro-winter-settings__option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-width: 0;
+  min-height: 46px;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.kiro-winter-settings__select {
+  width: auto;
+  max-width: 58%;
+  min-width: 0;
+  padding: 7px 9px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius, 10px);
+  color: var(--text);
+  background: var(--panel, transparent);
+  font: inherit;
+}
+
+.kiro-winter-settings__select:focus-visible,
+.kiro-winter-settings__row .language-select-trigger:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.kiro-winter-settings__panel > small {
+  color: var(--muted);
+}

@@ -1,1 +1,175 @@
-Lmtpcm8td2ludGVyLWFkbWluIHsKICBkaXNwbGF5OiBncmlkOwogIGdhcDogMTZweDsKICBtaW4td2lkdGg6IDA7CiAgY29sb3I6IHZhcigtLWFkbWluLXRleHQpOwp9Cgoua2lyby13aW50ZXItYWRtaW5fX2NhcmQgewogIG1pbi13aWR0aDogMDsKICBjb2xvcjogdmFyKC0tYWRtaW4tdGV4dCk7CiAgYmFja2dyb3VuZDogdmFyKC0tYWRtaW4tY2FyZC1iZyk7CiAgYm9yZGVyLWNvbG9yOiB2YXIoLS1hZG1pbi1ib3JkZXIpOwp9Cgoua2lyby13aW50ZXItYWRtaW5fX2ludHJvIC5hZG1pbi1jYXJkLWJvZHkgewogIGRpc3BsYXk6IGdyaWQ7CiAgZ2FwOiA2cHg7Cn0KCi5raXJvLXdpbnRlci1hZG1pbl9faW50cm8gaDIgewogIG1hcmdpbjogMDsKICBjb2xvcjogdmFyKC0tYWRtaW4tdGV4dCk7CiAgZm9udC1zaXplOiAxNnB4OwogIGxpbmUtaGVpZ2h0OiAxLjQ7Cn0KCi5raXJvLXdpbnRlci1hZG1pbl9faW50cm8gcCwKLmtpcm8td2ludGVyLWFkbWluX19tZXNzYWdlIHsKICBtYXJnaW46IDA7CiAgY29sb3I6IHZhcigtLWFkbWluLW11dGVkKTsKICBsaW5lLWhlaWdodDogMS41NTsKfQoKLmtpcm8td2ludGVyLWFkbWluX19tZXNzYWdlIHsKICBmb250LXNpemU6IDEzcHg7Cn0KCi5raXJvLXdpbnRlci1hZG1pbl9fbWVzc2FnZVtkYXRhLXN0YXRlPSJlcnJvciJdIHsKICBjb2xvcjogdmFyKC0tZGFuZ2VyLCB2YXIoLS1hZG1pbi10ZXh0KSk7Cn0KCi5raXJvLXdpbnRlci1hZG1pbl9fbWVzc2FnZVtkYXRhLXN0YXRlPSJzdWNjZXNzIl0gewogIGNvbG9yOiB2YXIoLS1zdWNjZXNzLCB2YXIoLS1hZG1pbi10ZXh0KSk7Cn0KCi5raXJvLXdpbnRlci1hZG1pbl9fbWVzc2FnZVtkYXRhLXN0YXRlPSJwZW5kaW5nIl0sCi5raXJvLXdpbnRlci1hZG1pbl9fbWVzc2FnZVtkYXRhLXN0YXRlPSJzYXZpbmciXSB7CiAgY29sb3I6IHZhcigtLWFkbWluLW11dGVkKTsKfQoKLmtpcm8td2ludGVyLWFkbWluX19zZWxlY3QgewogIHdpZHRoOiBtaW4oMTAwJSwgMjIwcHgpOwogIG1pbi13aWR0aDogMDsKfQoKLmtpcm8td2ludGVyLWFkbWluX19hY3Rpb25zIHsKICBkaXNwbGF5OiBmbGV4OwogIGFsaWduLWl0ZW1zOiBjZW50ZXI7CiAganVzdGlmeS1jb250ZW50OiBmbGV4LWVuZDsKICBnYXA6IDE0cHg7CiAgZmxleC13cmFwOiB3cmFwOwp9Cgoua2lyby13aW50ZXItYWRtaW5fX2FjdGlvbnMgLmtpcm8td2ludGVyLWFkbWluX19tZXNzYWdlIHsKICBtYXJnaW4tcmlnaHQ6IGF1dG87Cn0KCi5raXJvLXdpbnRlci1hZG1pbl9fc2F2ZSB7CiAgbWluLXdpZHRoOiAxNjhweDsKfQoKLmtpcm8td2ludGVyLWFkbWluX19zYXZlOmRpc2FibGVkIHsKICBjdXJzb3I6IGRlZmF1bHQ7CiAgb3BhY2l0eTogMC42Owp9Cgoua2lyby13aW50ZXItYWRtaW5fX2NvbG9yIHsKICB3aWR0aDogNTJweDsKICBoZWlnaHQ6IDQwcHg7CiAgcGFkZGluZzogM3B4OwogIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWFkbWluLWJvcmRlcik7CiAgYm9yZGVyLXJhZGl1czogOHB4OwogIGJhY2tncm91bmQ6IHZhcigtLWFkbWluLWNhcmQtYmcpOwogIGN1cnNvcjogcG9pbnRlcjsKfQoKLmtpcm8td2ludGVyLWFkbWluX19jb2xvcjpmb2N1cy12aXNpYmxlLAoua2lyby13aW50ZXItYWRtaW5fX2ZpbGU6Zm9jdXMtdmlzaWJsZSwKLmtpcm8td2ludGVyLWFkbWluX19pbWFnZS1jbGVhcjpmb2N1cy12aXNpYmxlIHsKICBvdXRsaW5lOiAycHggc29saWQgdmFyKC0tYWRtaW4tcmluZyk7CiAgb3V0bGluZS1vZmZzZXQ6IDJweDsKfQoKLmtpcm8td2ludGVyLWFkbWluX19pbXBvcnQtZHJvcC5pbXBvcnQtZHJvcCB7CiAgZGlzcGxheTogZ3JpZDsKICBqdXN0aWZ5LWl0ZW1zOiBjZW50ZXI7CiAgYWxpZ24tY29udGVudDogY2VudGVyOwogIGdhcDogMTNweDsKICBtaW4td2lkdGg6IDA7CiAgbWluLWhlaWdodDogMTg0cHg7CiAgcGFkZGluZzogMjZweCAxNnB4OwogIGJvcmRlcjogMXB4IGRhc2hlZCB2YXIoLS1hZG1pbi1ib3JkZXItc3Ryb25nKTsKICBib3JkZXItcmFkaXVzOiAxMnB4OwogIGJhY2tncm91bmQ6IHZhcigtLWFkbWluLXN1cmZhY2UtMik7CiAgdGV4dC1hbGlnbjogY2VudGVyOwogIHRyYW5zaXRpb246IGJvcmRlci1jb2xvciAxMjBtcyBlYXNlLCBiYWNrZ3JvdW5kLWNvbG9yIDEyMG1zIGVhc2U7Cn0KCi5raXJvLXdpbnRlci1hZG1pbl9faW1wb3J0LWRyb3AuaXMtZHJhZ2dpbmcgewogIGJvcmRlci1jb2xvcjogdmFyKC0tYWNjZW50KTsKICBiYWNrZ3JvdW5kOiBjb2xvci1taXgoaW4gc3JnYiwgdmFyKC0tYWNjZW50KSAxMCUsIHZhcigtLWFkbWluLXN1cmZhY2UtMikpOwp9Cgoua2lyby13aW50ZXItYWRtaW5fX3VwbG9hZC1zeW1ib2wgewogIGRpc3BsYXk6IGdyaWQ7CiAgcGxhY2UtaXRlbXM6IGNlbnRlcjsKICB3aWR0aDogNTRweDsKICBoZWlnaHQ6IDU0cHg7CiAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tYWRtaW4tYm9yZGVyKTsKICBib3JkZXItcmFkaXVzOiAxNXB4OwogIGJhY2tncm91bmQ6IHZhcigtLWFkbWluLXN1cmZhY2UpOwogIGNvbG9yOiB2YXIoLS1hY2NlbnQpOwp9Cgoua2lyby13aW50ZXItYWRtaW5fX2Ryb3AtdGl0bGUgewogIGNvbG9yOiB2YXIoLS1hZG1pbi10ZXh0KTsKfQoKLmtpcm8td2ludGVyLWFkbWluX19kcm9wLWhpbnQgewogIG1heC13aWR0aDogNTIwcHg7CiAgbWFyZ2luOiAwOwogIGNvbG9yOiB2YXIoLS1hZG1pbi1tdXRlZCk7CiAgZm9udC1zaXplOiAxMnB4OwogIGxpbmUtaGVpZ2h0OiAxLjY7Cn0KCi5raXJvLXdpbnRlci1hZG1pbl9faW1hZ2UtY2hvb3NlIHsKICBtaW4taGVpZ2h0OiAzNnB4Owp9Cgoua2lyby13aW50ZXItYWRtaW5fX2ZpbGUgewogIGRpc3BsYXk6IG5vbmU7Cn0KCi5raXJvLXdpbnRlci1hZG1pbl9faW1hZ2UtcHJldmlldyB7CiAgZGlzcGxheTogYmxvY2s7CiAgd2lkdGg6IG1pbigxMDAlLCAyMjBweCk7CiAgbWF4LWhlaWdodDogMTIwcHg7CiAgb2JqZWN0LWZpdDogY29udGFpbjsKICBvYmplY3QtcG9zaXRpb246IGxlZnQgY2VudGVyOwogIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWFkbWluLWJvcmRlcik7CiAgYm9yZGVyLXJhZGl1czogOHB4OwogIGJhY2tncm91bmQ6IHZhcigtLWFkbWluLWNhcmQtYmcpOwp9Cgoua2lyby13aW50ZXItYWRtaW5fX2ltYWdlLXByZXZpZXdbaGlkZGVuXSwKLmtpcm8td2ludGVyLWFkbWluX19pbWFnZS1jbGVhcltoaWRkZW5dIHsKICBkaXNwbGF5OiBub25lOwp9CgpAbWVkaWEgKG1heC13aWR0aDogNzIwcHgpIHsKICAua2lyby13aW50ZXItYWRtaW5fX2FjdGlvbnMgewogICAgYWxpZ24taXRlbXM6IHN0cmV0Y2g7CiAgfQogIC5raXJvLXdpbnRlci1hZG1pbl9fc2F2ZSB7CiAgICB3aWR0aDogMTAwJTsKICB9CiAgLmtpcm8td2ludGVyLWFkbWluX19zZWxlY3QgewogICAgd2lkdGg6IDEwMCU7CiAgfQogIC5raXJvLXdpbnRlci1hZG1pbl9faW1wb3J0LWRyb3AuaW1wb3J0LWRyb3AgewogICAgbWluLWhlaWdodDogMTY0cHg7CiAgICBwYWRkaW5nOiAyMnB4IDEycHg7CiAgfQp9Cg==
+.kiro-winter-admin {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  color: var(--admin-text);
+}
+
+.kiro-winter-admin__card {
+  min-width: 0;
+  color: var(--admin-text);
+  background: var(--admin-card-bg);
+  border-color: var(--admin-border);
+}
+
+.kiro-winter-admin__intro .admin-card-body {
+  display: grid;
+  gap: 6px;
+}
+
+.kiro-winter-admin__intro h2 {
+  margin: 0;
+  color: var(--admin-text);
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.kiro-winter-admin__intro p,
+.kiro-winter-admin__message {
+  margin: 0;
+  color: var(--admin-muted);
+  line-height: 1.55;
+}
+
+.kiro-winter-admin__message {
+  font-size: 13px;
+}
+
+.kiro-winter-admin__message[data-state="error"] {
+  color: var(--danger, var(--admin-text));
+}
+
+.kiro-winter-admin__message[data-state="success"] {
+  color: var(--success, var(--admin-text));
+}
+
+.kiro-winter-admin__message[data-state="pending"],
+.kiro-winter-admin__message[data-state="saving"] {
+  color: var(--admin-muted);
+}
+
+.kiro-winter-admin__select {
+  width: min(100%, 220px);
+  min-width: 0;
+}
+
+.kiro-winter-admin__actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.kiro-winter-admin__actions .kiro-winter-admin__message {
+  margin-right: auto;
+}
+
+.kiro-winter-admin__save {
+  min-width: 168px;
+}
+
+.kiro-winter-admin__save:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+.kiro-winter-admin__color {
+  width: 52px;
+  height: 40px;
+  padding: 3px;
+  border: 1px solid var(--admin-border);
+  border-radius: 8px;
+  background: var(--admin-card-bg);
+  cursor: pointer;
+}
+
+.kiro-winter-admin__color:focus-visible,
+.kiro-winter-admin__file:focus-visible,
+.kiro-winter-admin__image-clear:focus-visible {
+  outline: 2px solid var(--admin-ring);
+  outline-offset: 2px;
+}
+
+.kiro-winter-admin__import-drop.import-drop {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 13px;
+  min-width: 0;
+  min-height: 184px;
+  padding: 26px 16px;
+  border: 1px dashed var(--admin-border-strong);
+  border-radius: 12px;
+  background: var(--admin-surface-2);
+  text-align: center;
+  transition: border-color 120ms ease, background-color 120ms ease;
+}
+
+.kiro-winter-admin__import-drop.is-dragging {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, var(--admin-surface-2));
+}
+
+.kiro-winter-admin__upload-symbol {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border: 1px solid var(--admin-border);
+  border-radius: 15px;
+  background: var(--admin-surface);
+  color: var(--accent);
+}
+
+.kiro-winter-admin__drop-title {
+  color: var(--admin-text);
+}
+
+.kiro-winter-admin__drop-hint {
+  max-width: 520px;
+  margin: 0;
+  color: var(--admin-muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.kiro-winter-admin__image-choose {
+  min-height: 36px;
+}
+
+.kiro-winter-admin__file {
+  display: none;
+}
+
+.kiro-winter-admin__image-preview {
+  display: block;
+  width: min(100%, 220px);
+  max-height: 120px;
+  object-fit: contain;
+  object-position: left center;
+  border: 1px solid var(--admin-border);
+  border-radius: 8px;
+  background: var(--admin-card-bg);
+}
+
+.kiro-winter-admin__image-preview[hidden],
+.kiro-winter-admin__image-clear[hidden] {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .kiro-winter-admin__actions {
+    align-items: stretch;
+  }
+  .kiro-winter-admin__save {
+    width: 100%;
+  }
+  .kiro-winter-admin__select {
+    width: 100%;
+  }
+  .kiro-winter-admin__import-drop.import-drop {
+    min-height: 164px;
+    padding: 22px 12px;
+  }
+}

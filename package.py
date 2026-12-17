@@ -1,1 +1,64 @@
-IiIiVmVyaWZ5IHRoZSBzaGlwcGVkIHJlbGVhc2Ugb3IgYnVpbGQgb25lIHVzaW5nIGFuIGV4dGVybmFsIHNpZ25pbmcga2V5LiIiIgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGJhc2U2NAppbXBvcnQgaGFzaGxpYgppbXBvcnQganNvbgppbXBvcnQgemlwZmlsZQpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCmZyb20gY3J5cHRvZ3JhcGh5Lmhhem1hdC5wcmltaXRpdmVzIGltcG9ydCBzZXJpYWxpemF0aW9uCmZyb20gY3J5cHRvZ3JhcGh5Lmhhem1hdC5wcmltaXRpdmVzLmFzeW1tZXRyaWMuZWQyNTUxOSBpbXBvcnQgRWQyNTUxOVB1YmxpY0tleQoKCmRlZiBzaGEoZGF0YSk6CiAgICByZXR1cm4gaGFzaGxpYi5zaGEyNTYoZGF0YSkuaGV4ZGlnZXN0KCkKCgpkZWYgY2hlY2soY29uZGl0aW9uLCBtZXNzYWdlKToKICAgIGlmIG5vdCBjb25kaXRpb246CiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcihtZXNzYWdlKQoKCnBhcnNlciA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKCkKcGFyc2VyLmFkZF9hcmd1bWVudCgiLS1zaWduIiwgdHlwZT1QYXRoKQphcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQptYW5pZmVzdCA9IGpzb24ubG9hZHMoUGF0aCgibWFuaWZlc3QuanNvbiIpLnJlYWRfdGV4dCgpKQp2ZXJzaW9uID0gbWFuaWZlc3RbInZlcnNpb24iXQpvdXQgPSBQYXRoKGYiZGlzdC9raXJvLXdpbnRlci17dmVyc2lvbn0uemlwIikKaW5kZXggPSBQYXRoKCJtaW5pc2hvcC1wbHVnaW4uanNvbiIpCmZpbGVzID0ge3A6IFBhdGgocCkucmVhZF9ieXRlcygpIGZvciBwIGluICgKICAgICJiYWNrZW5kL2tpcm9fd2ludGVyL19faW5pdF9fLnB5IiwgImZyb250ZW5kL2luZGV4LmpzIiwgImZyb250ZW5kL2FkbWluLmpzIiwKICAgICJmcm9udGVuZC9hZG1pbi5jc3MiLCAiZnJvbnRlbmQvY3VzdG9tZXIuY3NzIiwgImZyb250ZW5kL3ByZXZpZXcud2VicCIsCiAgICAibG9jYWxlcy9lbi5qc29uIiwgImxvY2FsZXMvcnUuanNvbiIKKX0KY2hlY2soZid2ZXJzaW9uID0gInt2ZXJzaW9ufSInLmVuY29kZSgpIGluIGZpbGVzWyJiYWNrZW5kL2tpcm9fd2ludGVyL19faW5pdF9fLnB5Il0sICJiYWNrZW5kIHZlcnNpb24iKQpzaWduYXR1cmUgPSAic2lnbmF0dXJlcy9lZDI1NTE5LnNpZyIKaWYgYXJncy5zaWduOgogICAga2V5ID0gc2VyaWFsaXphdGlvbi5sb2FkX3BlbV9wcml2YXRlX2tleShhcmdzLnNpZ24ucmVhZF9ieXRlcygpLCBwYXNzd29yZD1Ob25lKQogICAgcHViID0ga2V5LnB1YmxpY19rZXkoKS5wdWJsaWNfYnl0ZXMoc2VyaWFsaXphdGlvbi5FbmNvZGluZy5SYXcsIHNlcmlhbGl6YXRpb24uUHVibGljRm9ybWF0LlJhdykKICAgIG1hbmlmZXN0LnVwZGF0ZShwdWJsaXNoZXJfcHVibGljX2tleT1iYXNlNjQuYjY0ZW5jb2RlKHB1YikuZGVjb2RlKCksIHB1Ymxpc2hlcl9maW5nZXJwcmludD1zaGEocHViKSwKICAgICAgICAgICAgICAgICAgICBmaWxlcz17bmFtZTogc2hhKGRhdGEpIGZvciBuYW1lLCBkYXRhIGluIGZpbGVzLml0ZW1zKCl9KQogICAgcmF3ID0ganNvbi5kdW1wcyhtYW5pZmVzdCwgZW5zdXJlX2FzY2lpPUZhbHNlLCBzb3J0X2tleXM9VHJ1ZSwgc2VwYXJhdG9ycz0oIiwiLCAiOiIpKS5lbmNvZGUoKQogICAgb3V0LnBhcmVudC5ta2RpcihleGlzdF9vaz1UcnVlKQogICAgd2l0aCB6aXBmaWxlLlppcEZpbGUob3V0LCAieCIsIHppcGZpbGUuWklQX0RFRkxBVEVEKSBhcyB6OgogICAgICAgIHoud3JpdGVzdHIoInBsdWdpbi5qc29uIiwgcmF3KQogICAgICAgIHoud3JpdGVzdHIoc2lnbmF0dXJlLCBrZXkuc2lnbihyYXcpKQogICAgICAgIGZvciBuYW1lLCBkYXRhIGluIGZpbGVzLml0ZW1zKCk6CiAgICAgICAgICAgIHoud3JpdGVzdHIobmFtZSwgZGF0YSkKICAgIGluZGV4LndyaXRlX3RleHQoanNvbi5kdW1wcyhkaWN0KHNjaGVtYV92ZXJzaW9uPTEsIGFydGlmYWN0PXN0cihvdXQpLCBzaGEyNTY9c2hhKG91dC5yZWFkX2J5dGVzKCkpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmVyc2lvbj12ZXJzaW9uKSwgaW5kZW50PTIpICsgIlxuIikKCnJlbGVhc2UgPSBqc29uLmxvYWRzKGluZGV4LnJlYWRfdGV4dCgpKQpjaGVjayhyZWxlYXNlWyJ2ZXJzaW9uIl0gPT0gdmVyc2lvbiBhbmQgcmVsZWFzZVsiYXJ0aWZhY3QiXSA9PSBzdHIob3V0KSwgInJlbGVhc2UgaW5kZXgiKQpjaGVjayhzaGEob3V0LnJlYWRfYnl0ZXMoKSkgPT0gcmVsZWFzZVsic2hhMjU2Il0sICJhcmNoaXZlIGhhc2giKQp3aXRoIHppcGZpbGUuWmlwRmlsZShvdXQpIGFzIHo6CiAgICBjaGVjayhzb3J0ZWQoei5uYW1lbGlzdCgpKSA9PSBzb3J0ZWQoWypmaWxlcywgInBsdWdpbi5qc29uIiwgc2lnbmF0dXJlXSksICJhcmNoaXZlIGNvbnRlbnRzIikKICAgIHJhdyA9IHoucmVhZCgicGx1Z2luLmpzb24iKQogICAgZGF0YSA9IGpzb24ubG9hZHMocmF3KQogICAgcHViID0gYmFzZTY0LmI2NGRlY29kZShkYXRhWyJwdWJsaXNoZXJfcHVibGljX2tleSJdKQogICAgRWQyNTUxOVB1YmxpY0tleS5mcm9tX3B1YmxpY19ieXRlcyhwdWIpLnZlcmlmeSh6LnJlYWQoc2lnbmF0dXJlKSwgcmF3KQogICAgY2hlY2soc2hhKHB1YikgPT0gZGF0YVsicHVibGlzaGVyX2ZpbmdlcnByaW50Il0sICJwdWJsaXNoZXIgZmluZ2VycHJpbnQiKQogICAgY2hlY2soYWxsKGRhdGFba10gPT0gdiBmb3IgaywgdiBpbiBtYW5pZmVzdC5pdGVtcygpKSwgIm1hbmlmZXN0IikKICAgIGZvciBuYW1lLCBjb250ZW50IGluIGZpbGVzLml0ZW1zKCk6CiAgICAgICAgY2hlY2soei5yZWFkKG5hbWUpID09IGNvbnRlbnQgYW5kIHNoYShjb250ZW50KSA9PSBkYXRhWyJmaWxlcyJdW25hbWVdLCBuYW1lKQpwcmludCgiVmVyaWZpZWQiLCBvdXQsIHJlbGVhc2VbInNoYTI1NiJdKQo=
+"""Verify the shipped release or build one using an external signing key."""
+import argparse
+import base64
+import hashlib
+import json
+import zipfile
+from pathlib import Path
+
+from cryptography.hazmat.primitives import serialization
+from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
+
+
+def sha(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def check(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+parser = argparse.ArgumentParser()
+parser.add_argument("--sign", type=Path)
+args = parser.parse_args()
+manifest = json.loads(Path("manifest.json").read_text())
+version = manifest["version"]
+out = Path(f"dist/kiro-winter-{version}.zip")
+index = Path("minishop-plugin.json")
+files = {p: Path(p).read_bytes() for p in (
+    "backend/kiro_winter/__init__.py", "frontend/index.js", "frontend/admin.js",
+    "frontend/admin.css", "frontend/customer.css", "frontend/preview.webp",
+    "locales/en.json", "locales/ru.json"
+)}
+check(f'version = "{version}"'.encode() in files["backend/kiro_winter/__init__.py"], "backend version")
+signature = "signatures/ed25519.sig"
+if args.sign:
+    key = serialization.load_pem_private_key(args.sign.read_bytes(), password=None)
+    pub = key.public_key().public_bytes(serialization.Encoding.Raw, serialization.PublicFormat.Raw)
+    manifest.update(publisher_public_key=base64.b64encode(pub).decode(), publisher_fingerprint=sha(pub),
+                    files={name: sha(data) for name, data in files.items()})
+    raw = json.dumps(manifest, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
+    out.parent.mkdir(exist_ok=True)
+    with zipfile.ZipFile(out, "x", zipfile.ZIP_DEFLATED) as z:
+        z.writestr("plugin.json", raw)
+        z.writestr(signature, key.sign(raw))
+        for name, data in files.items():
+            z.writestr(name, data)
+    index.write_text(json.dumps(dict(schema_version=1, artifact=str(out), sha256=sha(out.read_bytes()),
+                                     version=version), indent=2) + "\n")
+
+release = json.loads(index.read_text())
+check(release["version"] == version and release["artifact"] == str(out), "release index")
+check(sha(out.read_bytes()) == release["sha256"], "archive hash")
+with zipfile.ZipFile(out) as z:
+    check(sorted(z.namelist()) == sorted([*files, "plugin.json", signature]), "archive contents")
+    raw = z.read("plugin.json")
+    data = json.loads(raw)
+    pub = base64.b64decode(data["publisher_public_key"])
+    Ed25519PublicKey.from_public_bytes(pub).verify(z.read(signature), raw)
+    check(sha(pub) == data["publisher_fingerprint"], "publisher fingerprint")
+    check(all(data[k] == v for k, v in manifest.items()), "manifest")
+    for name, content in files.items():
+        check(z.read(name) == content and sha(content) == data["files"][name], name)
+print("Verified", out, release["sha256"])

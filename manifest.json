@@ -1,1 +1,62 @@
-ewogICJiYWNrZW5kIjogewogICAgImVudHJ5X3BvaW50IjogImtpcm9fd2ludGVyOnBsdWdpbiIKICB9LAogICJjb3JlX2NvbXBhdGliaWxpdHkiOiB7CiAgICAibW9kZSI6ICJjYXBhYmlsaXRpZXMiLAogICAgInJlcXVpcmVzIjogewogICAgICAidWlfY29tcG9zaXRpb24iOiAxLAogICAgICAidXNlcl91aSI6IDEKICAgIH0KICB9LAogICJjb3JlX3JldmlzaW9uIjogIjhmNzkzOWRmIiwKICAiZGVzY3JpcHRpb24iOiAi0KHQvdC10LPQvtC/0LDQtCwg0YHRg9Cz0YDQvtCx0Ysg0Lgg0YHQvdC10LPQvtGD0LHQvtGA0YnQuNC6LiDQntCx0YnQuNC1INC90LDRgdGC0YDQvtC50LrQuCDQsiDQsNC00LzQuNC90LrQtSDQuCDQu9C40YfQvdGL0LUg0LIg0L/RgNC+0YTQuNC70LUuINCd0LDQttC80LjRgtC1INC90LAg0LvQvtCz0L7RgtC40L8sINGH0YLQvtCx0Ysg0YDQsNGB0YfQuNGB0YLQuNGC0Ywg0YHQvdC10LMuIiwKICAiZnJvbnRlbmQiOiB7CiAgICAiZW50cnkiOiAiYWRtaW4uanMiLAogICAgInN0eWxlcyI6IFsiYWRtaW4uY3NzIl0sCiAgICAic2V0dGluZ3NfdGFicyI6IFsKICAgICAgewogICAgICAgICJpZCI6ICJzZXR0aW5ncyIsCiAgICAgICAgImxhYmVsIjogItCX0LjQvNC90LXQtSDQvtGE0L7RgNC80LvQtdC90LjQtSIsCiAgICAgICAgImkxOG5LZXkiOiAiYWRtaW5fa2lyb193aW50ZXJfc2V0dGluZ3MiLAogICAgICAgICJvcmRlciI6IDAsCiAgICAgICAgInZpZXciOiAic2V0dGluZ3MiCiAgICAgIH0KICAgIF0sCiAgICAidXNlciI6IHsKICAgICAgImVudHJ5IjogImluZGV4LmpzIiwKICAgICAgInN0eWxlcyI6IFsiY3VzdG9tZXIuY3NzIl0sCiAgICAgICJzbG90cyI6IFsKICAgICAgICB7CiAgICAgICAgICAiaWQiOiAid2ludGVyIiwKICAgICAgICAgICJsYWJlbCI6ICLQl9C40LzQvdC10LUg0L7RhNC+0YDQvNC70LXQvdC40LUiLAogICAgICAgICAgIm9yZGVyIjogNSwKICAgICAgICAgICJwbGFjZW1lbnQiOiAiYWZ0ZXIiLAogICAgICAgICAgInRhcmdldCI6ICJ1c2VyLmhvbWUuY29udGVudCIsCiAgICAgICAgICAidmlldyI6ICJ3aW50ZXIiCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAiaWQiOiAid2ludGVyLXNldHRpbmdzIiwKICAgICAgICAgICJsYWJlbCI6ICLQl9C40LzQvdC10LUg0L7RhNC+0YDQvNC70LXQvdC40LUiLAogICAgICAgICAgIm9yZGVyIjogNSwKICAgICAgICAgICJwbGFjZW1lbnQiOiAiYWZ0ZXIiLAogICAgICAgICAgInRhcmdldCI6ICJ1c2VyLnNldHRpbmdzLnByb2ZpbGUiLAogICAgICAgICAgInZpZXciOiAid2ludGVyLXNldHRpbmdzIgogICAgICAgIH0KICAgICAgXQogICAgfSwKICAgICJwcmV2aWV3IjogInByZXZpZXcud2VicCIKICB9LAogICJmcm9udGVuZF9ob3N0X2FwaSI6IDEsCiAgImlkIjogImtpcm8td2ludGVyIiwKICAibmFtZSI6ICJLSVJPIFdpbnRlciIsCiAgInBsdWdpbl9hcGkiOiAxLAogICJwdWJsaXNoZXIiOiAia2lyb3Byb2plY3QiLAogICJydW50aW1lIjogewogICAgIm1hY2hpbmUiOiAieDg2XzY0IiwKICAgICJweXRob24iOiAiMy4xMiIsCiAgICAic3lzdGVtIjogImxpbnV4IgogIH0sCiAgInNjaGVtYV92ZXJzaW9uIjogMSwKICAidmVyc2lvbiI6ICIxLjIuOSIKfQo=
+{
+  "backend": {
+    "entry_point": "kiro_winter:plugin"
+  },
+  "core_compatibility": {
+    "mode": "capabilities",
+    "requires": {
+      "ui_composition": 1,
+      "user_ui": 1
+    }
+  },
+  "core_revision": "8f7939df",
+  "description": "Снегопад, сугробы и снегоуборщик. Общие настройки в админке и личные в профиле. Нажмите на логотип, чтобы расчистить снег.",
+  "frontend": {
+    "entry": "admin.js",
+    "styles": ["admin.css"],
+    "settings_tabs": [
+      {
+        "id": "settings",
+        "label": "Зимнее оформление",
+        "i18nKey": "admin_kiro_winter_settings",
+        "order": 0,
+        "view": "settings"
+      }
+    ],
+    "user": {
+      "entry": "index.js",
+      "styles": ["customer.css"],
+      "slots": [
+        {
+          "id": "winter",
+          "label": "Зимнее оформление",
+          "order": 5,
+          "placement": "after",
+          "target": "user.home.content",
+          "view": "winter"
+        },
+        {
+          "id": "winter-settings",
+          "label": "Зимнее оформление",
+          "order": 5,
+          "placement": "after",
+          "target": "user.settings.profile",
+          "view": "winter-settings"
+        }
+      ]
+    },
+    "preview": "preview.webp"
+  },
+  "frontend_host_api": 1,
+  "id": "kiro-winter",
+  "name": "KIRO Winter",
+  "plugin_api": 1,
+  "publisher": "kiroproject",
+  "runtime": {
+    "machine": "x86_64",
+    "python": "3.12",
+    "system": "linux"
+  },
+  "schema_version": 1,
+  "version": "1.2.9"
+}

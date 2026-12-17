@@ -1,1 +1,6 @@
-ewogICJzY2hlbWFfdmVyc2lvbiI6IDEsCiAgImFydGlmYWN0IjogImRpc3Qva2lyby13aW50ZXItMS4yLjkuemlwIiwKICAic2hhMjU2IjogIjhkY2YzZDFhMzQzN2IzOWVjNzMxYjJiOGRkMzM1OGRkMmI4MzIyYjRlMjljNWQzNTZkYWMxYjQwZTVjYzRhMjUiLAogICJ2ZXJzaW9uIjogIjEuMi45Igp9Cg==
+{
+  "schema_version": 1,
+  "artifact": "dist/kiro-winter-1.2.9.zip",
+  "sha256": "8dcf3d1a3437b39ec731b2b8dd3358dd2b8322b4e29c5d356dac1b40e5cc4a25",
+  "version": "1.2.9"
+}
